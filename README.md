@@ -1,5 +1,7 @@
 # claude-self-learning
 
+> **Archived.** Claude Code's built-in memory (`CLAUDE.md`, `.claude/rules/` and auto-memory) now covers most of this. For small, installable skills, see [claude-skills](https://github.com/BrianAllenGit/claude-skills). This repository is read-only and kept for history.
+
 A Claude Code plugin that makes every skill self-improving.
 
 Install it once. Every repo you work in builds a `.claude/patterns/` folder that grows smarter every session.
